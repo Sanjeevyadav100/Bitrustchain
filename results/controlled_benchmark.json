@@ -1,0 +1,130 @@
+[
+  {
+    "condition": "single_serial",
+    "workers": 1,
+    "transactions": 1000,
+    "throughput_tps": 29.144,
+    "latency": {
+      "bdc": {
+        "p50_ms": 10.271,
+        "p95_ms": 11.526,
+        "p99_ms": 13.502,
+        "mean_ms": 10.743
+      },
+      "mfbr": {
+        "p50_ms": 0.337,
+        "p95_ms": 0.45,
+        "p99_ms": 0.546,
+        "mean_ms": 0.344
+      },
+      "rec": {
+        "p50_ms": 22.597,
+        "p95_ms": 25.424,
+        "p99_ms": 30.081,
+        "mean_ms": 23.222
+      },
+      "end_to_end": {
+        "p50_ms": 33.196,
+        "p95_ms": 37.003,
+        "p99_ms": 44.868,
+        "mean_ms": 34.311
+      }
+    }
+  },
+  {
+    "condition": "single_parallel",
+    "workers": 4,
+    "transactions": 1000,
+    "throughput_tps": 21.473,
+    "latency": {
+      "bdc": {
+        "p50_ms": 54.998,
+        "p95_ms": 68.691,
+        "p99_ms": 80.632,
+        "mean_ms": 56.049
+      },
+      "mfbr": {
+        "p50_ms": 0.631,
+        "p95_ms": 2.101,
+        "p99_ms": 3.017,
+        "mean_ms": 0.892
+      },
+      "rec": {
+        "p50_ms": 126.811,
+        "p95_ms": 155.171,
+        "p99_ms": 169.387,
+        "mean_ms": 128.672
+      },
+      "end_to_end": {
+        "p50_ms": 183.006,
+        "p95_ms": 217.738,
+        "p99_ms": 240.544,
+        "mean_ms": 185.617
+      }
+    }
+  },
+  {
+    "condition": "dual_serial",
+    "workers": 1,
+    "transactions": 1000,
+    "throughput_tps": 28.045,
+    "latency": {
+      "bdc": {
+        "p50_ms": 10.553,
+        "p95_ms": 12.996,
+        "p99_ms": 16.386,
+        "mean_ms": 10.998
+      },
+      "mfbr": {
+        "p50_ms": 0.344,
+        "p95_ms": 0.461,
+        "p99_ms": 0.634,
+        "mean_ms": 0.353
+      },
+      "rec": {
+        "p50_ms": 22.746,
+        "p95_ms": 29.064,
+        "p99_ms": 47.449,
+        "mean_ms": 24.302
+      },
+      "end_to_end": {
+        "p50_ms": 33.701,
+        "p95_ms": 41.687,
+        "p99_ms": 63.774,
+        "mean_ms": 35.656
+      }
+    }
+  },
+  {
+    "condition": "dual_parallel",
+    "workers": 4,
+    "transactions": 1000,
+    "throughput_tps": 20.164,
+    "latency": {
+      "bdc": {
+        "p50_ms": 57.961,
+        "p95_ms": 76.749,
+        "p99_ms": 91.381,
+        "mean_ms": 59.451
+      },
+      "mfbr": {
+        "p50_ms": 0.616,
+        "p95_ms": 2.231,
+        "p99_ms": 3.031,
+        "mean_ms": 0.896
+      },
+      "rec": {
+        "p50_ms": 133.801,
+        "p95_ms": 171.786,
+        "p99_ms": 188.597,
+        "mean_ms": 137.291
+      },
+      "end_to_end": {
+        "p50_ms": 192.422,
+        "p95_ms": 246.341,
+        "p99_ms": 263.408,
+        "mean_ms": 197.641
+      }
+    }
+  }
+]
