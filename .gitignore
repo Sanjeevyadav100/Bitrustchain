@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# Node / Hardhat / Foundry
+node_modules/
+cache/
+artifacts/
+out/
+
+# Large simulation traces, results & chain data
+*.fcd.xml
+*.pcap
+nodes/
+results/
